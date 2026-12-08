@@ -24,3 +24,6 @@ doc/thesis/preview/
 doc/thesis/preview-template/
 doc/thesis/__pycache__/
 *.pyc
+
+# === Office 临时锁文件 ===
+~$*

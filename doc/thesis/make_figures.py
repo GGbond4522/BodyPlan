@@ -416,7 +416,7 @@ def fig_entities():
                    "每日时长", "伤病", "训练限制", "建档状态"])
     entity_figure("fig09_entity_body.png", "身体数据",
                   ["记录编号", "身高", "体重", "BMI", "身体评分", "记录时间"])
-    entity_figure("fig10_entity_exercise.png", "动作视频",
+    entity_figure("fig10_entity_exercise.png", "动作库",
                   ["动作编号", "动作名称", "目标部位", "运动类型", "难度", "场景",
                    "器械", "禁忌标签", "视频地址"])
     entity_figure("fig11_entity_plan.png", "训练计划",
@@ -507,7 +507,7 @@ def fig_er_local():
     ent(*top, "训练计划")
     ent(*left, "推荐记录")
     ent(*right, "计划明细")
-    ent(*under, "动作视频")
+    ent(*under, "动作库")
 
     # 关系名与基数：都放在线条右侧，不与线相交
     c.text(top[0] + 0.28, (top[1] + eh / 2 + bus) / 2, "生成", pt=9, anchor="lm")
